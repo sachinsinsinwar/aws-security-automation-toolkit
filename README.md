@@ -67,3 +67,12 @@ source .venv/bin/activate
 
 # Install dependencies
 pip install -r requirements.txt
+
+### Run all audits at once
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+
+python run_all.py
